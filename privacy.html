@@ -26,6 +26,9 @@ p { line-height: 1.65; }
 <h3>Optional iCloud synchronization</h3>
 <p>iCloud synchronization is off by default. If you enable it, EchoLingo uploads the categories you select—translation history, favorites, and/or configuration—to your private CloudKit database under your Apple Account, for synchronization with your other devices using that account. Configuration includes provider details, prompts, language preferences, and AI consent choices, but excludes API keys. Record payloads use CloudKit encrypted fields. Apple processes iCloud data under its own terms and privacy policy.</p>
 <p>You can turn synchronization off on each device; doing so keeps existing local and cloud data. While synchronization is enabled for a category, deletions of its records propagate to other synchronized devices. API keys remain in each device’s Keychain and must be configured separately.</p>
+<h3>Optional WebDAV synchronization</h3>
+<p>WebDAV synchronization is off by default. If you configure a dedicated HTTPS directory and enable it, EchoLingo sends your selected history, favorites, and/or configuration directly to that server. Configuration excludes translation API keys. Your WebDAV username and password authenticate requests and remain in the device Keychain. The server can read synchronization files and receive ordinary network information such as your IP address; its operator’s policies govern retention and access.</p>
+<p>Devices using the same directory can synchronize records and deletions. iCloud and WebDAV can be enabled independently; categories selected in both are sent to both services. Turning WebDAV sync off keeps existing local and server data. Manage server-side data with your WebDAV provider.</p>
 <h3>On-device data and backups</h3>
 <p>EchoLingo stores settings, prompts, translation history, and favorites on your device. Provider API keys are stored in Keychain. The main app and system translation extension share the information they need to use the same settings and records. If you export a backup, you choose where to save it. Ordinary backups exclude API keys. The separate credential export is password-protected.</p>
 <p>You can delete history, favorites, and provider configurations in EchoLingo. Manage or delete exported backup files wherever you saved them.</p><p><a href="https://github.com/thankyoumyteens/echolingo-support/issues">Contact EchoLingo support on GitHub</a>. Issues are public. Do not include private text, credentials, or personal details.</p></section>
@@ -39,6 +42,9 @@ p { line-height: 1.65; }
 <h3>可选的 iCloud 同步</h3>
 <p>iCloud 同步默认关闭。开启后，EchoLingo 会将您选中的翻译历史、收藏和/或配置上传到当前 Apple 账户的 CloudKit 私有数据库，供同一账户下的其他设备同步。配置包含服务信息、提示词、语言偏好和 AI 授权选择，不包含 API 密钥。记录正文使用 CloudKit 加密字段。Apple 按其条款和隐私政策处理 iCloud 数据。</p>
 <p>您可以在各设备关闭同步，关闭后保留已有的本地和云端数据。某一类别开启同步时，其中记录的删除会传播到参与该类别同步的其他设备。API 密钥保留在各设备钥匙串中，需要分别配置。</p>
+<h3>可选的 WebDAV 同步</h3>
+<p>WebDAV 同步默认关闭。配置专用 HTTPS 目录并开启后，EchoLingo 会将您选择的历史、收藏和/或配置直接发送到该服务器。配置不包含翻译 API 密钥。WebDAV 用户名和密码用于验证请求，保存在设备钥匙串中。服务器可以读取同步文件，也可能收到 IP 地址等常规网络信息；数据留存和访问由服务器运营者的政策决定。</p>
+<p>使用同一目录的设备可以同步记录及其删除。iCloud 与 WebDAV 可分别开启；两者都选中的类别会发送到两个服务。关闭 WebDAV 同步会保留已有的本地和服务器数据。服务器端数据请通过所选 WebDAV 服务管理。</p>
 <h3>设备上的数据和备份</h3>
 <p>设置、提示词、翻译历史和收藏存储在设备上。API 密钥保存在系统钥匙串中。主 App 与系统翻译扩展共享完成翻译所需的设置和记录。导出备份时，保存位置由您选择。普通备份不包含 API 密钥。密钥可另行导出为密码保护的备份。</p>
 <p>您可以在 EchoLingo 中删除历史、收藏和服务配置。已导出的备份可在其保存位置管理或删除。</p><p><a href="https://github.com/thankyoumyteens/echolingo-support/issues">在 GitHub 联系 EchoLingo 支持</a>。问题记录公开，请勿填写私人文本、密钥或个人信息。</p></section>
